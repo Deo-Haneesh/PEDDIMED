@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --color-primary-500: #319795;
+    --color-primary-600: #2C7A7B;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800 font-sans;
+  }
+}
+
+/* Custom premium styles */
+.rural-card {
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-[var(--color-primary-500)] to-[var(--color-primary-600)] text-white font-bold rounded-lg shadow-md hover:shadow-lg transform active:scale-95 transition-all;
+}
